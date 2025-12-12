@@ -1,0 +1,9 @@
+# Prisma
+.env
+.env.*.local
+/prisma/.env
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
